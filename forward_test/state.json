@@ -3,7 +3,7 @@
     "entry_cost_rate": 0.0015,
     "entry_open_utc": "2026-07-25T00:00:00Z",
     "entry_price": 73.97,
-    "equity": 0.8069532242801156,
+    "equity": 0.8285511693929993,
     "equity_curve": [
       {
         "equity": 0.9985,
@@ -4060,10 +4060,18 @@
       {
         "equity": 0.8069532242801156,
         "open_utc": "2026-12-24T04:00:00Z"
+      },
+      {
+        "equity": 0.8166722995809133,
+        "open_utc": "2026-12-24T08:00:00Z"
+      },
+      {
+        "equity": 0.8285511693929993,
+        "open_utc": "2026-12-24T12:00:00Z"
       }
     ],
     "name": "SOL/USDT buy-and-hold",
-    "net_return": -0.19304677571988438,
+    "net_return": -0.17144883060700067,
     "position": 1
   },
   "candidate_id": "H2|solusdt|4h|side-short|hold_bars-20",
@@ -4181,20 +4189,20 @@
   ],
   "closed_trades_count": 10,
   "created_at_utc": "2026-07-24T12:15:17Z",
-  "eligible_index": 913,
+  "eligible_index": 915,
   "equity": 0.9114418927025619,
   "first_eligible_open_utc": "2026-07-25T00:00:00Z",
   "hashes": {
-    "ledger_head": "b3bd51f70d964e478b1008e50ec493a6f6f51599e9d7d4c3d2f33ed9ed61db0f",
+    "ledger_head": "c5abcee5bc0347899bd2a384cd0236ab02c6192573d4b1ecb54e85e945366eb3",
     "parameter_sha256": "a81471a4f44ed58246ef63bb4de420505aac8d725402bdcef9954e04497eac78",
     "prereg_sha256": "0e83bddc6fea02ef19fdca69a0face24358da57a8901ca4d8849c0eca9b97c2b"
   },
   "high_watermark": 1.0048131431412304,
-  "last_close": 59.78,
-  "last_open_mark_utc": "2026-12-24T04:00:00Z",
-  "last_processed_open_utc": "2026-12-24T04:00:00Z",
-  "ledger_entries": 1562,
-  "ledger_head": "b3bd51f70d964e478b1008e50ec493a6f6f51599e9d7d4c3d2f33ed9ed61db0f",
+  "last_close": 61.38,
+  "last_open_mark_utc": "2026-12-24T12:00:00Z",
+  "last_processed_open_utc": "2026-12-24T12:00:00Z",
+  "ledger_entries": 1565,
+  "ledger_head": "c5abcee5bc0347899bd2a384cd0236ab02c6192573d4b1ecb54e85e945366eb3",
   "max_drawdown": 0.14576384916342955,
   "observations": {
     "2026-07-25T00:00:00Z": "a80a9b5b7f63bbb5178ccec68d95f10f3cdc432c8d78f8fc3190319d93974771",
@@ -5110,7 +5118,9 @@
     "2026-12-23T16:00:00Z": "c02173dca19e81176a8f52da71ed6df4b113edd55186ac881d81ec6e9eee70af",
     "2026-12-23T20:00:00Z": "a098422355c0adf3afd3bc2c84dac436b67fb847ea4e0cdd7309a9ac43cfd5c1",
     "2026-12-24T00:00:00Z": "c72b81964eb074a9987f38566869f7320d109662ac8768a8def1f349f7b9d2b4",
-    "2026-12-24T04:00:00Z": "fae1dd4d42baf1d21975a27e757b028e7721dcc08f43b669dd6886ae988af73a"
+    "2026-12-24T04:00:00Z": "fae1dd4d42baf1d21975a27e757b028e7721dcc08f43b669dd6886ae988af73a",
+    "2026-12-24T08:00:00Z": "c7aa8c556d0c17fc333591f32451adf62698924223680b5b3bd50355d4bd7d19",
+    "2026-12-24T12:00:00Z": "e9504f2df1f64ee6fee4625b3eec8a07174f36fc09bc7b8671a62b940c86d345"
   },
   "open_marks": {
     "2026-07-25T00:00:00Z": {
@@ -7854,6 +7864,12 @@
     },
     "2026-12-24T04:00:00Z": {
       "open": 59.11
+    },
+    "2026-12-24T08:00:00Z": {
+      "open": 59.79
+    },
+    "2026-12-24T12:00:00Z": {
+      "open": 60.49
     }
   },
   "open_trade": null,
@@ -11911,6 +11927,14 @@
       {
         "equity": 0.9114418927025619,
         "open_utc": "2026-12-24T04:00:00Z"
+      },
+      {
+        "equity": 0.9114418927025619,
+        "open_utc": "2026-12-24T08:00:00Z"
+      },
+      {
+        "equity": 0.9114418927025619,
+        "open_utc": "2026-12-24T12:00:00Z"
       }
     ],
     "initial_equity": 1.0,
@@ -11921,10 +11945,10 @@
   "prereg_commit": "16c82a3",
   "prereg_sha256": "0e83bddc6fea02ef19fdca69a0face24358da57a8901ca4d8849c0eca9b97c2b",
   "schema_version": 1,
-  "state_checkpoint_sha256": "4ac9accb7261da70495e5347e26a01ee04868d8f3d25ee1d85ef084341da83fc",
+  "state_checkpoint_sha256": "c18e137af490f4ed515873c0ac1eefc61eda450fa2b3d13f7b0daa390351018a",
   "status": "RUNNING",
   "study_id": "h2_solusdt_4h_short_hold20_forward_2026",
   "terminal": null,
   "underpowered_deadline_utc": "2027-07-25T00:00:00Z",
-  "updated_at_utc": "2026-12-24T11:35:53Z"
+  "updated_at_utc": "2026-12-24T18:50:20Z"
 }
